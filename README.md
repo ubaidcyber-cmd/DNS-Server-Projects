@@ -1,12 +1,17 @@
-# DNS-Server-Projects
-Cisco Packet Tracer DNS Server Configuration and Practical Documentation.
-DNS Server Configuration Project
+# DNS Server Configuration Project
 
-Project Overview
+> Cisco Packet Tracer DNS server configuration and practical documentation.
+
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Topic](https://img.shields.io/badge/Topic-DNS-0A66C2?style=flat-square)
+
+📄 **[Read the full practical documentation (PDF)](DNS_Server_Configuration_Documentation.pdf)**
+
+## Project Overview
 
 This project demonstrates Domain Name System (DNS) server configuration using Cisco Packet Tracer.
 
-Objectives
+## Objectives
 
 - Understand DNS fundamentals.
 - Configure a DNS server.
@@ -14,14 +19,14 @@ Objectives
 - Map domain names to IP addresses.
 - Test DNS functionality.
 
-Tools Used
+## Tools Used
 
 - Cisco Packet Tracer
 - Server
 - Switch
 - PCs
 
-Practical Tasks
+## Practical Tasks
 
 1. Create a network topology.
 2. Connect PCs and server through a switch.
@@ -31,7 +36,7 @@ Practical Tasks
 6. Configure DNS settings on client PCs.
 7. Test domain name resolution.
 
-Key Concepts Learned
+## Key Concepts Learned
 
 - DNS
 - Domain Name Resolution
@@ -39,12 +44,11 @@ Key Concepts Learned
 - IP Addressing
 - Network Connectivity
 
-Learning Outcomes
+## Learning Outcomes
 
 Learned how DNS translates domain names into IP addresses and helps devices access network services.
 
-Author
+## Author
 
-Ubaid ur Raza
-
-Cyber Security Student | Networking & Cybersecurity Learner
+**Ubaid Ur Raza** · Cyber Security Student | Networking & Cybersecurity Learner
+[GitHub profile](https://github.com/ubaidcyber-cmd)
